@@ -41,16 +41,21 @@
             <span class="letter img-t">T</span>
             <span class="letter img-y">Y</span>
           </div>
-          <h1>International de mexico</h1>
+          <h1><span class="mobile-prefix">Specialty </span>International de M&eacute;xico</h1>
         </div>
       </div>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
       <nav>
         <div class="nav-links">
           <a href="#inicio">Inicio</a>
           <a href="#nosotros">Nosotros</a>
-          <a href="#noticias">Noticias</a>
           <a href="#servicios">Servicios</a>
           <a href="#clientes">Clientes</a>
+          <a href="empleados.html">Empleados</a>
           <a href="#contacto">Contacto</a>
         </div>
 
@@ -184,26 +189,6 @@ Estamos comprometidos en  satisfacer las necesidades  de nuestros clientes media
       </div>
     </section>
 
-    <!-- Sección Noticias -->
-    <section id="noticias" class="news-section">
-      <div class="container">
-        <h2>Noticias</h2>
-        <div class="news-carousel" aria-label="Carrusel de noticias">
-          <button class="news-nav prev" type="button" aria-label="Anterior">
-            &#10094;
-          </button>
-          <div class="news-viewport">
-            <ul class="news-track" aria-live="polite">
-              <li class="news-empty">Cargando noticias...</li>
-            </ul>
-          </div>
-          <button class="news-nav next" type="button" aria-label="Siguiente">
-            &#10095;
-          </button>
-        </div>
-      </div>
-    </section>
-
     <!-- Lightbox para ver imagen a pantalla completa -->
     <div class="lightbox" id="news-lightbox" role="dialog" aria-modal="true" aria-label="Imagen de noticia" hidden>
       <button class="lightbox-close" type="button" aria-label="Cerrar">&times;</button>
@@ -215,6 +200,150 @@ Estamos comprometidos en  satisfacer las necesidades  de nuestros clientes media
       <h2 class="visually-hidden">Servicios</h2>
       <div class="services-stack" aria-label="Servicios"></div>
     </section>
+
+    <!-- Sección Clientes -->
+    <section id="clientes" class="clients-section">
+      <div class="container">
+        <h2>Nuestros Clientes</h2>
+        <p class="intro">
+          Contamos con una amplia cartera de clientes de diferentes sectores como lo son el sector salud, transporte, energético, tecnología y telecomunicación, tanto nacionales como internacionales.
+        </p>
+        <div class="sectors-grid">
+          <!-- Sector Salud -->
+          <div class="sector-card">
+            <div class="icon-wrapper health-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path class="pulse-line" d="M22 12h-4l-3 9L9 3l-3 9H2" />
+              </svg>
+            </div>
+            <h3>Sector Salud</h3>
+          </div>
+          <!-- Transporte -->
+          <div class="sector-card">
+            <div class="icon-wrapper transport-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13" />
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+                <circle class="wheel" cx="5.5" cy="18.5" r="2.5" />
+                <circle class="wheel" cx="18.5" cy="18.5" r="2.5" />
+              </svg>
+            </div>
+            <h3>Transporte</h3>
+          </div>
+          <!-- Energético -->
+          <div class="sector-card">
+            <div class="icon-wrapper energy-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon class="bolt" points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <h3>Energético</h3>
+          </div>
+          <!-- Tecnología y Telecomunicación -->
+          <div class="sector-card">
+            <div class="icon-wrapper tech-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path class="signal s3" d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path class="signal s2" d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path class="signal s1" d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
+            </div>
+            <h3>Tecnología y Telecomunicación</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="contact-section">
+      <div class="container">
+        <h2>Contacto</h2>
+        <div class="contact-grid">
+          <!-- Información de contacto -->
+          <div class="contact-info">
+            <div class="info-block">
+              <h3>Ventas</h3>
+              <p><strong>Teléfono:</strong> <a href="tel:+528181450275">(81) 81450275</a> Ext. 155</p>
+              <p>Estamos ubicados en zonas estratégicas compartiendo frontera con EUA</p>
+            </div>
+            
+            <div class="iso-block">
+              <p><strong>Certificada en ISO 9001-2015</strong></p>
+              <img src="docs/PJR logo COLOR.JPG" alt="Certificación ISO 9001-2015" class="iso-logo" loading="lazy">
+            </div>
+
+            <div class="locations-block">
+              <div class="location-item">
+                <h4>MATRIZ PLANTA APODACA</h4>
+                <address>
+                  Av. Industria de Autopartes #100<br>
+                  Parque Industrial Stiva, Apodaca, Nuevo León, México, C.P. 66626
+                </address>
+                <p class="note">A sólo 5 minutos del Aeropuerto Internacional de Monterrey</p>
+              </div>
+              <div class="location-item">
+                <h4>PLANTA MONCLOVA</h4>
+                <address>
+                  Av. Acceso Norte #200, Parque Industrial, Frontera, Coahuila, México, C.P. 25617
+                </address>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulario -->
+          <div class="contact-form-container">
+            <div class="form-header">
+              <h3>Cotiza tu proyecto aquí</h3>
+              <!--<a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="linkedin-link" aria-label="LinkedIn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001 2.5 2.5 0 0 1 0-5.001zM3 9h4v12H3zM10 9h3.7v1.7h.05c.52-.98 1.8-2 3.7-2 3.96 0 4.7 2.6 4.7 6v6h-4v-5.3c0-1.26-.02-2.88-1.75-2.88-1.76 0-2.03 1.38-2.03 2.8V21h-4z"/></svg>
+              </a>-->
+            </div>
+            <p class="eng-note">También contamos con servicio de ingeniería inversa</p>
+            
+            <form class="contact-form">
+              <div class="form-group"><label for="nombre">Nombre</label><input type="text" id="nombre" name="nombre" required></div>
+              <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" required></div>
+              <div class="form-group"><label for="compania">Compañía</label><input type="text" id="compania" name="compania"></div>
+              <div class="form-group"><label for="mensaje">¿Tienes un proyecto en especial? Cuéntanos...</label><textarea id="mensaje" name="mensaje" rows="4" required></textarea></div>
+              <button type="submit" class="submit-btn">Enviar</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Botón volver arriba -->
+    <button id="backToTop" class="back-to-top" aria-label="Volver al principio" hidden>&#8679;</button>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3>Specialty International de Mexico</h3>
+            <p>Expertos en fabricación metálica y soluciones industriales de alta calidad.</p>
+          </div>
+          <div class="footer-links">
+            <h4>Enlaces Rápidos</h4>
+            <ul>
+              <li><a href="#inicio">Inicio</a></li>
+              <li><a href="#nosotros">Nosotros</a></li>
+              <li><a href="#servicios">Servicios</a></li>
+              <li><a href="empleados.html">Portal Empleados</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact-info">
+            <h4>Contacto</h4>
+            <p>Parque Industrial Stiva, Apodaca, N.L.</p>
+            <p>Tel: (81) 81450275</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Specialty International de Mexico. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
 
     <script src="./script.js"></script>
     

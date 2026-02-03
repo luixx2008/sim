@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es-mx">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empleados | Specialty International de Mexico</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- Pantalla de carga -->
+    <div id="loader" class="loader" aria-hidden="true">
+      <div class="loader-content">
+        <img src="docs/logo.png" alt="Cargando" class="loader-logo"/>
+      </div>
+    </div>
+
+    <!-- Header reutilizado -->
+    <header>
+      <div class="logo-container">
+        <a href="index.html"><img src="docs/Logo.png" alt="Logo"></a>
+        <div class="title-container">
+          <h1>Portal de Empleados</h1>
+        </div>
+      </div>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav>
+        <div class="nav-links">
+          <a href="index.html">Volver al Sitio</a>
+          <a href="#tablero">Tablero RH</a>
+          <a href="#checador">Checador</a>
+          <a href="#postulate">Bolsa de Trabajo</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Sección Tablero RH (Antes Noticias) -->
+    <section id="tablero" class="news-section">
+      <div class="container">
+        <h2>Tablero de Recursos Humanos</h2>
+        <p class="intro">Mantente al día con los últimos comunicados, eventos y avisos importantes de la empresa.</p>
+        <div class="news-carousel" aria-label="Carrusel de noticias">
+          <button class="news-nav prev" type="button">&#10094;</button>
+          <div class="news-viewport">
+            <ul class="news-track" aria-live="polite">
+              <li class="news-empty">Cargando comunicados...</li>
+            </ul>
+          </div>
+          <button class="news-nav next" type="button">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="news-lightbox" role="dialog" aria-modal="true" hidden>
+      <button class="lightbox-close" type="button">&times;</button>
+      <img class="lightbox-image" alt="">
+    </div>
+
+    <!-- Simulación Checador de Nóminas -->
+    <section id="checador" class="payroll-section">
+      <div class="container">
+        <h2>Checador de Nóminas</h2>
+        <p class="intro">Registro de asistencia reciente (Simulación en tiempo real)</p>
+        
+        <div class="payroll-table-wrapper">
+          <table class="payroll-table">
+            <thead>
+              <tr>
+                <th>ID Empleado</th>
+                <th>Nombre</th>
+                <th>Fecha</th>
+                <th>Entrada</th>
+                <th>Salida</th>
+                <th>Estatus</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>EMP-042</td>
+                <td>Juan Pérez</td>
+                <td>03/02/2026</td>
+                <td>07:55 AM</td>
+                <td>05:00 PM</td>
+                <td><span class="status on-time">Puntual</span></td>
+              </tr>
+              <tr>
+                <td>EMP-108</td>
+                <td>María García</td>
+                <td>03/02/2026</td>
+                <td>08:05 AM</td>
+                <td>05:02 PM</td>
+                <td><span class="status late">Retardo</span></td>
+              </tr>
+              <tr>
+                <td>EMP-099</td>
+                <td>Carlos López</td>
+                <td>03/02/2026</td>
+                <td>07:50 AM</td>
+                <td>05:15 PM</td>
+                <td><span class="status on-time">Puntual</span></td>
+              </tr>
+              <tr>
+                <td>EMP-215</td>
+                <td>Ana Rodríguez</td>
+                <td>03/02/2026</td>
+                <td>08:00 AM</td>
+                <td>04:55 PM</td>
+                <td><span class="status early-leave">Salida Anticipada</span></td>
+              </tr>
+              <tr>
+                <td>EMP-301</td>
+                <td>Luis Hernández</td>
+                <td>03/02/2026</td>
+                <td>--:--</td>
+                <td>--:--</td>
+                <td><span class="status absent">Falta</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Postúlate -->
+    <section id="postulate" class="careers-section">
+      <div class="container">
+        <div class="careers-content">
+          <div class="careers-text">
+            <h2>¿Interesado en trabajar aquí?</h2>
+            <h3>¡Postúlate!</h3>
+            <p>Estamos siempre en busca de talento apasionado por la industria metalmecánica. Si buscas crecimiento y un excelente ambiente laboral, déjanos tus datos.</p>
+            <ul class="benefits-list">
+              <li>Prestaciones superiores a la ley</li>
+              <li>Capacitación continua</li>
+              <li>Oportunidades de crecimiento</li>
+            </ul>
+          </div>
+          <div class="careers-form-wrapper">
+            <form class="contact-form">
+              <div class="form-group">
+                <label for="c-nombre">Nombre Completo</label>
+                <input type="text" id="c-nombre" required>
+              </div>
+              <div class="form-group">
+                <label for="c-puesto">Puesto de Interés</label>
+                <select id="c-puesto">
+                  <option>Operador General</option>
+                  <option>Soldador</option>
+                  <option>Ingeniero de Diseño</option>
+                  <option>Administrativo</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="c-telefono">Teléfono</label>
+                <input type="tel" id="c-telefono" required>
+              </div>
+              <div class="form-group">
+                <label for="c-cv">Enlace a CV (LinkedIn/Drive)</label>
+                <input type="url" id="c-cv">
+              </div>
+              <button type="submit" class="submit-btn">Enviar Solicitud</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-bottom">
+          <p>&copy; 2024 Specialty International de Mexico. Uso exclusivo para personal autorizado.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
